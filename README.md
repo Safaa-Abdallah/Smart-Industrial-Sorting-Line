@@ -235,3 +235,37 @@ Industrial Automation | Industrial IoT | Data Analytics
 Watch the integrated industrial sorting system in operation, including SCADA control, interactive 3D visualization, real-time production analytics, and Industrial IoT communication.
 
 [▶ Watch the Project Demonstration](./Smart_Industrial_Sorting_Portfolio.mov)
+
+## 18. System Interface Gallery
+
+The following AI-enhanced visual illustrations are based on frames from the recorded project demonstration.
+
+### 18.1 SCADA Control Interface
+
+Real-time process monitoring, operator controls, production counters and system diagnostics.
+
+![SCADA Control](./7078DDD3-447D-4D62-B96E-73A02B8CC3C2.png)
+
+### 18.2 Interactive 3D Factory
+
+Virtual conveyor system, weighing station, sorting mechanism and product acceptance and rejection paths.
+
+![3D Factory](./8074A40E-8BAD-4707-A501-3BA3318AB9E5.png)
+
+### 18.3 Industrial Data Analytics
+
+Production statistics, quality indicators, weight trends and database consistency monitoring.
+
+![Analytics Dashboard](./B46850A3-60C1-428C-90B9-3E089CD34FC4.png)
+
+### 18.4 Industrial IoT Communication
+
+Node-RED data flow integrating Modbus TCP, MQTT telemetry and industrial data processing.
+
+![IIoT Data Flow](./647DDB82-0C38-4647-8867-D17567EFA290.png)
+
+---
+
+**Smart Industrial Sorting & Quality Control Line**
+
+Developed by Safaa Abdallah | Engineering Portfolio 2026
