@@ -1,0 +1,49 @@
+Tag,Table,Zero_based_address,Registers_or_bits,Type,PLC_location,HMI_access,Notes
+Start_PB,Coil,0,1,BOOL,%QX0.0,RW,Boolean
+Stop_PB,Coil,1,1,BOOL,%QX0.1,RW,Boolean
+Reset_PB,Coil,2,1,BOOL,%QX0.2,RW,Boolean
+EStop_Active,Coil,3,1,BOOL,%QX0.3,RW,Boolean
+Auto_Mode,Coil,4,1,BOOL,%QX0.4,RW,Boolean
+Manual_Conveyor_PB,Coil,5,1,BOOL,%QX0.5,RW,Boolean
+Manual_Pusher_PB,Coil,6,1,BOOL,%QX0.6,RW,Boolean
+Sim_Enable,Coil,7,1,BOOL,%QX0.7,RW,Boolean
+Sim_Clear,Coil,8,1,BOOL,%QX1.0,RW,Boolean
+Sim_UseCustomWeight,Coil,9,1,BOOL,%QX1.1,RW,Boolean
+Sim_Jam,Coil,10,1,BOOL,%QX1.2,RW,Boolean
+Conveyor_Cmd,Coil,16,1,BOOL,%QX2.0,RO,Boolean
+Pusher_Cmd,Coil,17,1,BOOL,%QX2.1,RO,Boolean
+System_Ready,Coil,18,1,BOOL,%QX2.2,RO,Boolean
+System_Running,Coil,19,1,BOOL,%QX2.3,RO,Boolean
+Fault_Active,Coil,20,1,BOOL,%QX2.4,RO,Boolean
+Weight_OK,Coil,21,1,BOOL,%QX2.5,RO,Boolean
+Recipe_Valid,Coil,22,1,BOOL,%QX2.6,RO,Boolean
+Product_In_Process,Coil,23,1,BOOL,%QX2.7,RO,Boolean
+Green_Lamp,Coil,24,1,BOOL,%QX3.0,RO,Boolean
+Yellow_Lamp,Coil,25,1,BOOL,%QX3.1,RO,Boolean
+Red_Lamp,Coil,26,1,BOOL,%QX3.2,RO,Boolean
+Alarm_Buzzer,Coil,27,1,BOOL,%QX3.3,RO,Boolean
+Entry_Sensor,Coil,28,1,BOOL,%QX3.4,RO,Boolean
+Weigh_Sensor,Coil,29,1,BOOL,%QX3.5,RO,Boolean
+Sort_Sensor,Coil,30,1,BOOL,%QX3.6,RO,Boolean
+Good_Exit_Sensor,Coil,31,1,BOOL,%QX3.7,RO,Boolean
+Reject_Exit_Sensor,Coil,32,1,BOOL,%QX4.0,RO,Boolean
+Pusher_Home_FB,Coil,33,1,BOOL,%QX4.1,RO,Boolean
+Pusher_Extended_FB,Coil,34,1,BOOL,%QX4.2,RO,Boolean
+Weight_Valid,Coil,35,1,BOOL,%QX4.3,RO,Boolean
+State,Holding register,0,1,INT,%QW0,RO,Integer
+Fault_Code,Holding register,1,1,INT,%QW1,RO,Integer
+Sim_Phase,Holding register,2,1,INT,%QW2,RO,Integer
+RejectStep,Holding register,3,1,INT,%QW3,RO,Integer
+MB_Total_Count_Hi,Holding register,4,1,UINT,%QW4,RO,"32-bit unsigned, high word then low word"
+MB_Total_Count_Lo,Holding register,5,1,UINT,%QW5,RO,"32-bit unsigned, high word then low word"
+MB_Good_Count_Hi,Holding register,6,1,UINT,%QW6,RO,"32-bit unsigned, high word then low word"
+MB_Good_Count_Lo,Holding register,7,1,UINT,%QW7,RO,"32-bit unsigned, high word then low word"
+MB_Reject_Count_Hi,Holding register,8,1,UINT,%QW8,RO,"32-bit unsigned, high word then low word"
+MB_Reject_Count_Lo,Holding register,9,1,UINT,%QW9,RO,"32-bit unsigned, high word then low word"
+MB_Product_ID_Hi,Holding register,10,1,UINT,%QW10,RO,"32-bit unsigned, high word then low word"
+MB_Product_ID_Lo,Holding register,11,1,UINT,%QW11,RO,"32-bit unsigned, high word then low word"
+MB_Weight,Holding register,12,1,INT,%QW12,RO,Rounded grams; -1 outside 0..30000 g
+MB_Measured_Weight,Holding register,13,1,INT,%QW13,RO,Rounded grams; -1 outside 0..30000 g
+MB_Min_Weight,Holding register,14,1,INT,%QW14,RO,Rounded grams; -1 outside 0..30000 g
+MB_Max_Weight,Holding register,15,1,INT,%QW15,RO,Rounded grams; -1 outside 0..30000 g
+MB_Sim_Weight,Holding register,16,1,INT,%QW16,RW,"Custom simulated weight in whole grams, 0..30000"
