@@ -269,3 +269,19 @@ Node-RED data flow integrating Modbus TCP, MQTT telemetry and industrial data pr
 **Smart Industrial Sorting & Quality Control Line**
 
 Developed by Safaa Abdallah | Engineering Portfolio 2026
+
+## 19. Project Source Code
+
+The integrated source package includes PLC programming, SCADA configuration, Industrial IoT communication, Python and SQL analytics, interactive 3D visualization, and unified SCADA navigation.
+
+[Download the Complete Source Package](./Sorting_GitHub_Source.zip)
+
+Setup instructions and configuration requirements are included in the archive.
+
+## 19. Project Source Code
+
+The integrated source package includes PLC programming, SCADA configuration, Industrial IoT communication, Python and SQL analytics, interactive 3D visualization, and unified SCADA navigation.
+
+[Download the Complete Source Package](./Sorting_GitHub_Source.zip)
+
+Setup instructions and configuration requirements are included in the archive.
