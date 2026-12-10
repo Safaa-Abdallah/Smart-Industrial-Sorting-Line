@@ -229,3 +229,9 @@ Engineering Portfolio — Project 02
 Industrial Automation | Industrial IoT | Data Analytics
 
 2026
+
+## 17. Project Demo Video
+
+Watch the integrated industrial sorting system in operation, including SCADA control, interactive 3D visualization, real-time production analytics, and Industrial IoT communication.
+
+[▶ Watch the Project Demonstration](./Smart_Industrial_Sorting_Portfolio.mov)
